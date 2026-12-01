@@ -1,0 +1,110 @@
+{
+  "shots": [
+    {
+      "name": "new-list",
+      "caption": "Add a list for each stage your work goes through.",
+      "steps": [
+        {
+          "click": {
+            "text": "Add List"
+          }
+        },
+        {
+          "type": {
+            "into": {
+              "selector": "#new-list-input"
+            },
+            "text": "Review"
+          }
+        },
+        {
+          "click": {
+            "selector": "[aria-label=\"Save new list\"]"
+          }
+        }
+      ]
+    },
+    {
+      "name": "card-menu",
+      "caption": "Each card's menu lets you edit or delete it.",
+      "steps": [
+        {
+          "click": {
+            "text": "Design the welcome page"
+          }
+        },
+        {
+          "click": {
+            "selector": "[aria-label=\"Card options\"]",
+            "within": {
+              "text": "Design the welcome page",
+              "closest": "[role=article]"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "edit-card",
+      "caption": "Change a card's title and description right on the board.",
+      "steps": [
+        {
+          "click": {
+            "text": "Write the getting started guide"
+          }
+        },
+        {
+          "click": {
+            "selector": "[aria-label=\"Card options\"]",
+            "within": {
+              "text": "Write the getting started guide",
+              "closest": "[role=article]"
+            }
+          }
+        },
+        {
+          "click": {
+            "selector": "[aria-label=\"Edit card\"]"
+          }
+        },
+        {
+          "type": {
+            "into": {
+              "selector": "textarea[aria-label=\"Card description\"]"
+            },
+            "text": " Add a screenshot of each step."
+          }
+        }
+      ]
+    },
+    {
+      "name": "add-card-video",
+      "caption": "Add a card to In progress: name it, add it, and the list's count goes up.",
+      "alt": "A recording of the kanban board: the cursor clicks Add Card under In progress, types Record the product demo, clicks Add, and the card appears at the bottom of the list as its count goes from 2 to 3.",
+      "video": true,
+      "steps": [
+        {
+          "click": {
+            "selector": "[aria-label=\"Add card to In progress\"]"
+          },
+          "seconds": 0.8
+        },
+        {
+          "type": {
+            "into": {
+              "selector": "input[placeholder=\"Card title\"]"
+            },
+            "text": "Record the product demo"
+          },
+          "seconds": 0.6
+        },
+        {
+          "click": {
+            "selector": "[aria-label=\"Add card\"]"
+          },
+          "seconds": 2
+        }
+      ]
+    }
+  ]
+}
